@@ -1,0 +1,109 @@
+/* Base styles (desktop-first design) */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #14161e;
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+h1 {
+  color: white;
+  text-align: center;
+}
+
+section {
+  background-color: #1d2133;
+  width: 350px;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+.btnss {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+  margin-top: 20px;
+}
+
+.btnss button {
+  height: 60px;
+  border-radius: 15px;
+  border: none;
+  color: white;
+  font-weight: bold;
+  background-color: #252b3e;
+  font-size: 18px;
+  transition: all 0.2s ease-in-out;
+}
+
+.btnss button:hover {
+  background-color: #6142e6;
+  transform: scale(1.05);
+}
+
+#results {
+  grid-column: span 1;
+  background-color: #6142e6;
+}
+
+#calO {
+  grid-column: span 2; 
+}
+
+.resultBox {
+  text-align: end;
+  color: white;
+  font-size: 40px;
+  padding: 15px;
+  border-radius: 10px;
+  background-color: #25293b;
+  margin-bottom: 10px;
+}
+
+.resultBox p {
+  margin: 0;
+  padding: 0;
+}
+
+/* 📱 Mobile (small phones) */
+@media (max-width: 480px) {
+  section {
+    width: 95%;
+    padding: 15px;
+  }
+
+  .btnss {
+    gap: 4px;
+  }
+
+  .btnss button {
+    height: 50px;
+    font-size: 16px;
+    border-radius: 12px;
+  }
+
+  .resultBox {
+    font-size: 28px;
+    padding: 10px;
+  }
+}
+
+@media (min-width: 481px) and (max-width: 768px) {
+  section {
+    width: 400px;
+  }
+
+  .btnss button {
+    height: 55px;
+    font-size: 17px;
+  }
+
+  .resultBox {
+    font-size: 32px;
+  }
+}
